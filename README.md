@@ -57,7 +57,7 @@ It’s built with a scalable **MERN architecture** and **RabbitMQ** for asynchro
 
 ### 🏠 Homepage  
 _Add your homepage screenshot here_  
-`![Homepage](./images/homepageScreenshot (1).png)`
+![Homepage](./images/homepageScreenshot (1).png)
 
 ---
 
