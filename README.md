@@ -55,46 +55,46 @@ It’s built with a scalable **MERN architecture** and **RabbitMQ** for asynchro
 
 ## 🖼 Screenshots
 
-### 🏠 Homepage  
-_Add your homepage screenshot here_  
-![Homepage](./images/homepageScreenshot (1).png)
+## 🖼 Screenshots
+
+### 🏠 Homepage
+![Homepage](./images/homepageScreenshot%20(1).png)
 
 ---
 
-### 📚 DSA Theory Page  
-_Explain DSA concepts visually and interactively_  
-`![DSA Theory Page](path/to/dsa_theory.png)`
+### 💻 Compiler Page
+![Compiler Page](./images/CompilerScreenshot%20(1).png)
 
 ---
 
-### 🧮 Bubble Sort Visualization  
-_Animated representation of sorting logic_  
-`![Bubble Sort Animation](path/to/bubble_sort.png)`
+### 🧮 Bubble Sort Visualization
+![Bubble Sort](./images/bubblesortimage%20(1).jpg)
 
 ---
 
-### 💻 Code Compiler  
-_Users can write, compile, and test their code in real time_  
-`![Compiler Page](path/to/compiler.png)`
+### 🏆 Contest Page
+![Contest Page](./images/ContestPage%20(1).png)
 
 ---
 
-### 🏆 Contest Page  
-_Secure environment with fullscreen enforcement and tab-switch detection_  
-`![Contest Page](path/to/contest.png)`
+### 📚 DSA Theory Page
+![DSA Theory Page](./images/DSAPageScreenshot%20(1).png)
 
 ---
 
-### 🧾 Problem List Page  
-_List of DSA questions for structured practice_  
-`![Problem List Page](path/to/problems.png)`
+### 🧾 Problem List Page
+![Problem List Page](./images/ProblemsPageScreenshot%20(1).png)
 
 ---
 
-### 📬 Contact Us & About Page  
-_Engage with users and describe the project purpose_  
-`![Contact Page](path/to/contact.png)`  
-`![About Page](path/to/about.png)`
+### 📬 Contact Us Page
+![Contact Us](./images/ContactUsnew.png)
+
+---
+
+### ℹ️ About Us Page
+![About Us](./images/AboutUsScreenshot%20(1).png)
+
 
 ---
 
